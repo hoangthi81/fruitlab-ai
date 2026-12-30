@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="340" viewBox="0 0 840 340" role="img" aria-labelledby="title">
+<title id="title">FruitLab comparative image classification workflow</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#718096"/></marker></defs>
+<rect x="1" y="1" width="838" height="338" rx="16" fill="#f8fafc" stroke="#d5dee7"/>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#243548">
+<text x="420" y="29" font-size="18" font-weight="bold">Shared experiment · two visual representations</text>
+<g fill="#fff" stroke="#a6b8c9">
+<rect x="285" y="45" width="270" height="43" rx="8"/><rect x="40" y="112" width="350" height="61" rx="9"/><rect x="450" y="112" width="350" height="61" rx="9"/>
+<rect x="40" y="199" width="164" height="46" rx="8"/><rect x="226" y="199" width="164" height="46" rx="8"/><rect x="450" y="199" width="350" height="46" rx="8"/>
+<rect x="130" y="278" width="580" height="45" rx="8" fill="#e7f1ef" stroke="#67978e"/></g>
+<g stroke="#718096" stroke-width="1.4" fill="none" marker-end="url(#arrow)">
+<path d="M420 88V100H215V112"/><path d="M420 88V100H625V112"/><path d="M215 173V186H122V199"/><path d="M215 173V186H308V199"/><path d="M625 173V199"/><path d="M122 245V259H420V278"/><path d="M308 245V259"/><path d="M625 245V259H420"/></g>
+<g font-weight="bold" font-size="14"><text x="420" y="63">Stratified image dataset</text><text x="215" y="133">Handcrafted features</text><text x="625" y="133">Transfer learning</text><text x="122" y="218">SVM</text><text x="308" y="218">Random Forest</text><text x="625" y="218">MobileNetV2</text><text x="420" y="296">Common test set · joint class evaluation</text></g>
+<g font-size="12" fill="#536c80"><text x="420" y="79">3,200 images · 16 balanced classes</text><text x="215" y="152">64 × 64 letterbox · HOG + HSV</text><text x="625" y="152">224 × 224 letterbox · ImageNet normalization</text><text x="122" y="234">RBF kernel</text><text x="308" y="234">Ensemble of trees</text><text x="625" y="234">Classifier training + fine-tuning</text><text x="420" y="313">Accuracy · macro-F1 · error analysis · web visualization</text></g></g></svg>

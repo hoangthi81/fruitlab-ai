@@ -33,7 +33,7 @@ The following outcomes are reported for the shared 480-image test set, where a c
 
 Random Forest outperformed SVM with the same handcrafted representation. MobileNetV2 produced the strongest results in the tested configurations. Its larger image input and ImageNet initialization mean that the comparison measures the complete experimental pipelines, rather than isolating the effect of an algorithm alone. Confusion matrices, per-class results and separate fruit-type/condition accuracy helped distinguish the sources of classification errors.
 
-The test set had been consulted in earlier development; a new independent evaluation and near-duplicate audit are needed before drawing broader conclusions. The model is a single-image classification prototype, not a food-safety assessment or a detector of multiple fruits.
+The test set had been consulted in earlier development; a new independent evaluation and near-duplicate audit are needed before drawing broader conclusions. A later single-image smoke test loaded all three saved checkpoints and reproduced their historical predicted labels on a hash-verified Test image; this verifies the inference workflow, not a new evaluation of the full 480-image set. The model is a single-image classification prototype, not a food-safety assessment or a detector of multiple fruits.
 
 ## Application design
 
@@ -61,3 +61,4 @@ FruitLab was developed and demonstrated as a local academic prototype (Nong Lam 
 **Model comparison**: saved results from the reported 480-image test experiment. The timing entries in the original interface have different measurement scopes and are not a directly comparable speed benchmark.
 
 ![FruitLab evaluation interface](comparison.png)
+
